@@ -1,0 +1,6 @@
+{
+  "name": "PyViz: Interactive Python Learning",
+  "description": "An interactive educational app to learn Python basics and data structures with visual animations and real-time execution simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
